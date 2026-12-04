@@ -4,7 +4,7 @@ Tags: woocommerce, product badges, product labels, sale badge, discount
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -79,6 +79,9 @@ Yes, badges are part of the page HTML. Rules based on the visitor (Pro: logged-i
 5. Mobile view.
 
 == Changelog ==
+
+= 1.0.2 =
+* Added a link to the optional Pro version on the plugin screen.
 
 = 1.0.1 =
 * Clarified badge limits in the documentation: you can create as many badge rules as you need; by default up to four badges show on each product (adjustable in the settings). No functional change.

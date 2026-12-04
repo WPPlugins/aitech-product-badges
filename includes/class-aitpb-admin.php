@@ -52,6 +52,9 @@ class AITPB_Admin {
 	 */
 	public static function action_links( $links ) {
 		array_unshift( $links, '<a href="' . esc_url( admin_url( 'edit.php?post_type=' . AITPB_Badges::POST_TYPE ) ) . '">' . esc_html__( 'Badges', 'aitech-product-badges' ) . '</a>' );
+		if ( ! self::pro_active() ) {
+			$links[] = '<a href="' . esc_url( 'https://aitech-product-badges.pages.dev/?ref=wporg-plugin#pricing' ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Upgrade to Pro', 'aitech-product-badges' ) . '</a>';
+		}
 		return $links;
 	}
 
@@ -127,6 +130,9 @@ class AITPB_Admin {
 				</table>
 				<?php submit_button(); ?>
 			</form>
+			<?php if ( ! self::pro_active() ) : ?>
+				<p class="description"><a href="<?php echo esc_url( 'https://aitech-product-badges.pages.dev/?ref=wporg-plugin#pricing' ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Upgrade to Pro', 'aitech-product-badges' ); ?></a></p>
+			<?php endif; ?>
 		</div>
 		<?php
 	}

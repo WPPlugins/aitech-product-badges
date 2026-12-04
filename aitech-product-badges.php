@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       AiTech Product Badges & Labels for WooCommerce
  * Description:       Sale, new, low-stock and custom product badges with display rules and live text variables. Create as many badge rules as you need; by default up to four badges show per product (adjustable). Works with classic and block themes.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * Author:            AiTech
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'AITPB_VERSION', '1.0.1' );
+define( 'AITPB_VERSION', '1.0.2' );
 define( 'AITPB_FILE', __FILE__ );
 define( 'AITPB_DIR', plugin_dir_path( __FILE__ ) );
 define( 'AITPB_URL', plugin_dir_url( __FILE__ ) );
