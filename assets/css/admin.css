@@ -1,0 +1,13 @@
+.aitpb-form th { width: 170px; }
+.aitpb-vars .button-link { font-family: monospace; font-size: 12px; margin-right: 4px; }
+.aitpb-group { border: 1px solid #dcdcde; background: #f6f7f7; border-radius: 6px; padding: 10px; margin: 8px 0; }
+.aitpb-cond { display: flex; gap: 6px; align-items: center; margin-bottom: 8px; flex-wrap: wrap; }
+.aitpb-cond select, .aitpb-cond input { max-width: 260px; }
+.aitpb-remove { font-size: 20px; line-height: 1; color: #b32d2e; text-decoration: none; }
+.aitpb-or { font-weight: 700; color: #2271b1; margin: 4px 0 4px 6px; }
+.aitpb-empty { font-style: italic; }
+.aitpb-preview-card { border: 1px solid #dcdcde; border-radius: 8px; overflow: hidden; }
+.aitpb-preview-img { position: relative; height: 200px; background: linear-gradient(135deg, #e5e7eb, #cbd5e1); }
+.aitpb-preview-meta { padding: 8px 10px; }
+.aitpb-pro-list { list-style: disc; margin-left: 18px; }
+.column-aitpb_preview { width: 160px; }

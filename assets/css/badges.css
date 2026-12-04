@@ -1,0 +1,32 @@
+/* AiTech Product Badges – front end. No JS, ~2 KB. */
+.aitpb-thumb { display: block; }
+.aitpb-thumb,
+.wc-block-components-product-image,
+.woocommerce-product-gallery__image,
+.wc-block-grid__product-image { position: relative; }
+
+.aitpb-badges { position: absolute; inset: 0; pointer-events: none; z-index: 9; }
+.aitpb-ctx-inline { position: static; display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0; }
+.aitpb-ctx-inline .aitpb-pos { position: static; flex-direction: row; }
+.aitpb-pos { position: absolute; display: flex; flex-direction: column; gap: 6px; padding: 8px; max-width: 70%; }
+.aitpb-pos-top-left { top: 0; left: 0; align-items: flex-start; }
+.aitpb-pos-top-right { top: 0; right: 0; align-items: flex-end; }
+.aitpb-pos-bottom-left { bottom: 0; left: 0; align-items: flex-start; }
+.aitpb-pos-bottom-right { bottom: 0; right: 0; align-items: flex-end; }
+
+.aitpb-badge {
+	display: inline-block; background: var(--aitpb-bg, #e11d48); color: var(--aitpb-fg, #fff);
+	font-size: var(--aitpb-fs, 13px); font-weight: 700; line-height: 1.2; letter-spacing: .01em;
+	padding: .35em .7em; white-space: nowrap; box-shadow: 0 1px 2px rgba(0,0,0,.15);
+	text-transform: none; pointer-events: auto;
+}
+.aitpb-shape-rectangle { border-radius: 0; }
+.aitpb-shape-rounded { border-radius: 6px; }
+.aitpb-shape-pill { border-radius: 999px; padding: .35em .9em; }
+.aitpb-shape-circle { border-radius: 50%; width: 3.6em; height: 3.6em; padding: 0; display: inline-flex; align-items: center; justify-content: center; text-align: center; white-space: normal; }
+.aitpb-shape-tag { border-radius: 4px 0 0 4px; position: relative; margin-right: .6em; }
+.aitpb-shape-tag::after { content: ""; position: absolute; right: -.6em; top: 0; border-style: solid; border-width: .95em 0 .95em .6em; border-color: transparent transparent transparent var(--aitpb-bg, #e11d48); }
+.aitpb-shape-ribbon { border-radius: 0 0 8px 0; padding: .45em 1em; }
+.aitpb-pos-top-right .aitpb-shape-ribbon { border-radius: 0 0 0 8px; }
+.aitpb-pos .aitpb-shape-ribbon:first-child { margin: -8px; }
+@media (max-width: 600px) { .aitpb-badge { font-size: calc(var(--aitpb-fs, 13px) * .85); } }
